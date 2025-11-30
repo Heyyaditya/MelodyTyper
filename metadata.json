@@ -1,0 +1,5 @@
+{
+  "name": "MelodyTyper",
+  "description": "Convert your favorite songs into a playable QWERTY piano experience. Upload an audio file, and AI will transcribe the melody into keystrokes for you to play along.",
+  "requestFramePermissions": []
+}
